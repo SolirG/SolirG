@@ -1,6 +1,6 @@
 # 张典 (Zhangdian)
 
-上海科技大学信息科学与技术学院（电子科学与技术专业）研一在读（2026 级），本科毕业于上海大学微电子学院。研究方向为 AI 芯片微架构、稀疏矩阵加速器设计与 SpinalHDL/Chisel RTL 验证。
+上海科技大学信息科学与技术学院（电子科学与技术专业）硕士一年级在读（2026 级），本科毕业于上海大学微电子学院。研究方向为 AI 芯片微架构、稀疏矩阵加速器设计与 SpinalHDL/Chisel RTL 验证。
 
 - 个人主页：<https://solirg.github.io/>
 - 联系邮箱：`zhangdian2026@shanghaitech.edu.cn`
@@ -15,8 +15,9 @@
 
 证书扫描件可在主页查看：<https://solirg.github.io/#honors>
 
-### 代码仓库（[`SolirG.github.io`](https://github.com/SolirG/SolirG.github.io)）
+### 开源硬件仓库
 
-- `projects/spada-bf16-accelerator/`：独立复现未开源硬件 RTL 的 *Spada*（ASPLOS '23）稀疏矩阵乘法加速器核心单元（MPE/APE，BF16 数据通路），含 SpinalHDL 源码、13 份 Verilog、Verilator 测试台及 45nm DC 综合脚本。
-- `projects/spada-fp64-reference/`：未开源的 *Spada* 硬件全系统顶层（`SpadaTop`、`GlobalCache`、`SwizzleCrossbar`、`TaskManager` 等）SpinalHDL 复现代码与稀疏测试算例。
-- `projects/spinalhdl-labs/`：SpinalHDL 硬件描述与仿真测试代码。
+ASPLOS '23 论文 *Spada* 官方仅公开了软件模拟器，未开源硬件 RTL。以下两个仓库为基于最新全系统 Wave 8 架构的独立硬件复现与变体实现：
+
+- [`SolirG/spada-fp64-rtl`](https://github.com/SolirG/spada-fp64-rtl)：**SPADA FP64 全系统硬件 RTL（Wave 8）**——使用 SpinalHDL 实现包含 `SpadaTop`、`GlobalCache`（1.5 MiB / 4-MSHR）、`SwizzleCrossbar` 与 `BandPartitioner`/`WindowAdapter` 的完整架构。7 个 SuiteSparse 矩阵 Verilator 全数验证通过，1 GHz 下几何平均 **10.49 GFLOPS**（达原论文 Fig.10 的 **116.1%**）；28nm 1 GHz 综合全部 20 个模块时序收敛，芯片总面积 `18.24 mm²`、功耗 `3.01 W`。
+- [`SolirG/spada-bf16-rtl`](https://github.com/SolirG/spada-bf16-rtl)：**SPADA BF16 稀疏矩阵加速器 RTL（Wave 8）**——将算术单元替换为 3 级流水 BF16 浮点通路，并采用 Compact-32b 压缩编码降低 HBM 带宽需求。7 矩阵实测全部零误差通过，几何平均 **13.92 GFLOPS**（达原论文 FP64 的 **154.0%**），附带高速 C++ Verilator 驱动与自动校验脚本。

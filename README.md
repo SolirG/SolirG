@@ -1,15 +1,9 @@
 # 张典 (Zhangdian)
 
-上海科技大学研一在读（2026 级），本科毕业于上海大学。研究方向为 AI 芯片微架构、稀疏矩阵加速器设计与 SpinalHDL/Chisel RTL 验证。
+上海科技大学信息科学与技术学院（电子科学与技术专业）研一在读（2026 级），本科毕业于上海大学微电子学院。研究方向为 AI 芯片微架构、稀疏矩阵加速器设计与 SpinalHDL/Chisel RTL 验证。
 
 - 个人主页：<https://solirg.github.io/>
 - 联系邮箱：`zhangdian2026@shanghaitech.edu.cn`
-
-### 代码仓库（[`SolirG.github.io`](https://github.com/SolirG/SolirG.github.io)）
-
-- `projects/spada-bf16-accelerator/`：Spada 稀疏矩阵乘法加速器核心单元（MPE/APE）BF16 重构 SpinalHDL 代码、导出的 13 份 Verilog、Verilator 测试台及 45nm DC 综合脚本。
-- `projects/spada-fp64-reference/`：Spada 全系统顶层（`SpadaTop`、`GlobalCache`、`SwizzleCrossbar`、`TaskManager` 等）SpinalHDL 代码与稀疏测试算例。
-- `projects/spinalhdl-labs/`：SpinalHDL 硬件描述与仿真测试代码。
 
 ### 竞赛与荣誉
 
@@ -20,3 +14,9 @@
 - 2025.12：2024–2025 学年**上海市奖学金**（`SJ2025102800059`）
 
 证书扫描件可在主页查看：<https://solirg.github.io/#honors>
+
+### 代码仓库（[`SolirG.github.io`](https://github.com/SolirG/SolirG.github.io)）
+
+- `projects/spada-bf16-accelerator/`：Spada 稀疏矩阵乘法加速器核心单元（MPE/APE）BF16 重构 SpinalHDL 代码、导出的 13 份 Verilog、Verilator 测试台及 45nm DC 综合脚本。
+- `projects/spada-fp64-reference/`：Spada 全系统顶层（`SpadaTop`、`GlobalCache`、`SwizzleCrossbar`、`TaskManager` 等）SpinalHDL 代码与稀疏测试算例。
+- `projects/spinalhdl-labs/`：SpinalHDL 硬件描述与仿真测试代码。

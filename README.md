@@ -17,6 +17,6 @@
 
 ### 代码仓库（[`SolirG.github.io`](https://github.com/SolirG/SolirG.github.io)）
 
-- `projects/spada-bf16-accelerator/`：Spada 稀疏矩阵乘法加速器核心单元（MPE/APE）BF16 重构 SpinalHDL 代码、导出的 13 份 Verilog、Verilator 测试台及 45nm DC 综合脚本。
-- `projects/spada-fp64-reference/`：Spada 全系统顶层（`SpadaTop`、`GlobalCache`、`SwizzleCrossbar`、`TaskManager` 等）SpinalHDL 代码与稀疏测试算例。
+- `projects/spada-bf16-accelerator/`：独立复现未开源硬件 RTL 的 *Spada*（ASPLOS '23）稀疏矩阵乘法加速器核心单元（MPE/APE，BF16 数据通路），含 SpinalHDL 源码、13 份 Verilog、Verilator 测试台及 45nm DC 综合脚本。
+- `projects/spada-fp64-reference/`：未开源的 *Spada* 硬件全系统顶层（`SpadaTop`、`GlobalCache`、`SwizzleCrossbar`、`TaskManager` 等）SpinalHDL 复现代码与稀疏测试算例。
 - `projects/spinalhdl-labs/`：SpinalHDL 硬件描述与仿真测试代码。
